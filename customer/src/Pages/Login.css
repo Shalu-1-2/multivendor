@@ -1,0 +1,154 @@
+/* Admin login - mobile app view */
+
+.login-page {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(165deg, #1e1b4b 0%, #5b21b6 55%, #be185d 100%);
+}
+
+.login-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: calc(48px + env(safe-area-inset-top)) 24px 54px;
+  color: #fff;
+  text-align: center;
+}
+
+.login-hero h1 {
+  margin-top: 18px;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.login-hero span {
+  margin-top: 10px;
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+.login-sheet {
+  flex: 1;
+  margin-top: -26px;
+  padding: 30px 22px calc(28px + env(safe-area-inset-bottom));
+  background: #fff;
+  border-radius: 30px 30px 0 0;
+}
+
+.login-sheet h2 {
+  font-size: 24px;
+  color: #1f1b3a;
+}
+
+.login-sub {
+  margin: 6px 0 24px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.login-label {
+  display: block;
+  margin: 16px 0 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.login-input {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 54px;
+  padding: 0 14px;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 14px;
+  color: #9ca3af;
+  background: #f9fafb;
+}
+
+.login-input:focus-within {
+  border-color: #7c3aed;
+  background: #fff;
+  color: #7c3aed;
+}
+
+.login-input input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 16px;            /* 16px se chhota ho to iPhone zoom karta hai */
+  color: #111827;
+}
+
+.login-eye {
+  display: flex;
+  align-items: center;
+  border: none;
+  background: transparent;
+  color: #9ca3af;
+  padding: 4px;
+}
+
+.login-btn {
+  width: 100%;
+  height: 54px;
+  margin-top: 28px;
+  border: none;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(90deg, #6d28d9, #db2777);
+  box-shadow: 0 10px 24px rgba(109, 40, 217, 0.35);
+}
+
+.login-btn:active {
+  transform: scale(0.98);
+}
+
+.login-btn:disabled {
+  opacity: 0.7;
+}
+
+.login-help {
+  margin-top: 22px;
+  font-size: 13px;
+  text-align: center;
+  color: #9ca3af;
+}
+
+.login-help a {
+  font-weight: 700;
+  color: #6d28d9;
+  text-decoration: none;
+}
+
+/* Register screen */
+.login-hero.compact {
+  padding: calc(28px + env(safe-area-inset-top)) 24px 44px;
+}
+
+.login-hero.compact h1 {
+  margin-top: 12px;
+  font-size: 24px;
+}
+
+.login-input.has-error {
+  border-color: #dc2626;
+}
+
+.reg-error {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  color: #dc2626;
+}

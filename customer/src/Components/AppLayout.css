@@ -1,0 +1,192 @@
+/* App shell: safed header + content + bottom tab bar */
+
+.app-shell {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: #f6f7fb;
+}
+
+/* Header: koi rang nahi, saaf safed */
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: calc(14px + env(safe-area-inset-top)) 18px 14px;
+  background: #fff;
+  border-bottom: 1px solid #eef0f5;
+}
+
+.app-header h1 {
+  font-size: 20px;
+  font-weight: 800;
+  color: #1f1b3a;
+}
+
+.app-header p {
+  margin-top: 2px;
+  font-size: 12.5px;
+  color: #8b93a5;
+}
+
+.header-avatar {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+  color: #6d28d9;
+  background: #f1ebff;
+}
+
+.app-main {
+  flex: 1;
+  padding: 18px 16px calc(96px + env(safe-area-inset-bottom));
+}
+
+/* Bottom tab bar */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 480px;
+  display: flex;
+  background: #fff;
+  border-top: 1px solid #eef0f5;
+  padding-bottom: env(safe-area-inset-bottom);
+  z-index: 20;
+}
+
+.nav-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 10px 0 9px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #9ca3af;
+  text-decoration: none;
+}
+
+.nav-item.active {
+  color: #6d28d9;
+}
+
+/* Loader / error screen */
+.full-loader {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 24px;
+  text-align: center;
+}
+
+.spinner {
+  width: 38px;
+  height: 38px;
+  border: 4px solid #e5e7eb;
+  border-top-color: #6d28d9;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.loader-error {
+  color: #b91c1c;
+  font-size: 14px;
+}
+
+.retry-btn {
+  padding: 11px 26px;
+  border: none;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+  background: #6d28d9;
+}
+
+/* Andar ke pages ka header (back button + title) */
+.sub-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: -18px -16px 16px;
+  padding: calc(10px + env(safe-area-inset-top)) 12px 10px;
+  background: #fff;
+  border-bottom: 1px solid #eef0f5;
+}
+
+.sub-header h1 {
+  flex: 1;
+  font-size: 18px;
+  font-weight: 800;
+  color: #1f1b3a;
+}
+
+.sub-back {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 12px;
+  color: #1f1b3a;
+  background: transparent;
+}
+
+.sub-back:active {
+  background: #f1f2f6;
+}
+
+.sub-spacer {
+  width: 40px;
+}
+
+/* Cart ka badge */
+.nav-icon {
+  position: relative;
+  display: flex;
+}
+
+.nav-badge {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 800;
+  color: #fff;
+  background: #db2777;
+  border-radius: 9px;
+}

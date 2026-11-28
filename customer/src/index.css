@@ -1,0 +1,40 @@
+/* Global base - mobile app view */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif;
+  background: #0f0d2e;
+  color: #1f2937;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Laptop par bhi phone jaisi chaudai (max 480px), beech me */
+#root {
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+  min-height: 100dvh;
+  position: relative;
+  overflow-x: hidden;
+  background: #f5f6fa;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}

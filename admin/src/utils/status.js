@@ -1,0 +1,13 @@
+// Order ke status: Admin ko dikhne wala naam aur rang
+
+export const ORDER_STATUS = {
+  pending: { label: 'New order', tone: 'orange' },
+  rejected: { label: 'Rejected', tone: 'red' },
+  awaiting_customer: { label: 'Awaiting customer', tone: 'blue' },
+  accepted: { label: 'Accepted', tone: 'green' },
+  dispatched: { label: 'Dispatched', tone: 'purple' },
+  delivered: { label: 'Delivered', tone: 'green' },
+  cancelled: { label: 'Cancelled', tone: 'grey' },
+};
+
+export const statusInfo = (status) => ORDER_STATUS[status] || { label: status, tone: 'grey' };

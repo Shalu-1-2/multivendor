@@ -1,0 +1,265 @@
+/* Dashboard, Profile, ComingSoon */
+
+/* ---------- Dashboard ---------- */
+.section-title {
+  margin: 2px 2px 10px;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: #8b93a5;
+}
+
+.section-gap {
+  margin-top: 24px;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.stat-card {
+  display: block;
+  padding: 16px;
+  color: inherit;
+  text-decoration: none;
+  background: #fff;
+  border: 1px solid #eef0f5;
+  border-radius: 18px;
+}
+
+.stat-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.stat-card h3 {
+  margin-top: 14px;
+  font-size: 28px;
+  font-weight: 800;
+  color: #1f1b3a;
+}
+
+.stat-card p {
+  margin-top: 2px;
+  font-size: 12.5px;
+  color: #6b7280;
+}
+
+.stat-arrow {
+  display: flex;
+  color: #c4c9d4;
+}
+
+.stat-ico {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.stat-ico.small {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+}
+
+.tone-purple { background: #f1ebff; color: #6d28d9; }
+.tone-red    { background: #feecec; color: #dc2626; }
+.tone-orange { background: #fff1e3; color: #ea7a0c; }
+.tone-blue   { background: #e6f1ff; color: #2563eb; }
+
+/* Loading ke waqt chamakti patti */
+.skeleton {
+  display: block;
+  width: 46px;
+  height: 30px;
+  margin-top: 14px;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #eceef3 25%, #f6f7fa 50%, #eceef3 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.2s infinite;
+}
+
+@keyframes shimmer {
+  from { background-position: 200% 0; }
+  to   { background-position: -200% 0; }
+}
+
+.quick-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.quick-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #374151;
+  text-decoration: none;
+  background: #fff;
+  border: 1px solid #eef0f5;
+  border-radius: 16px;
+}
+
+.attention-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.attention-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  font-size: 14px;
+  color: #1f2937;
+  text-decoration: none;
+  background: #fff;
+  border: 1px solid #eef0f5;
+  border-radius: 16px;
+}
+
+.attention-text {
+  flex: 1;
+  line-height: 1.4;
+}
+
+.all-clear {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  font-size: 14px;
+  color: #166534;
+  background: #ecfdf5;
+  border: 1px solid #bbf7d0;
+  border-radius: 16px;
+}
+
+.stat-card:active,
+.quick-tile:active,
+.attention-item:active {
+  transform: scale(0.98);
+}
+
+/* ---------- Profile ---------- */
+.profile-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 16px;
+  background: #fff;
+  border: 1px solid #eef0f5;
+  border-radius: 20px;
+}
+
+.avatar {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  font-weight: 800;
+  color: #6d28d9;
+  background: #f1ebff;
+}
+
+.profile-card h2 {
+  margin-top: 12px;
+  font-size: 19px;
+  color: #1f1b3a;
+}
+
+.profile-card p {
+  margin-top: 2px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.info-card {
+  margin-top: 14px;
+  padding: 6px 16px;
+  background: #fff;
+  border: 1px solid #eef0f5;
+  border-radius: 20px;
+}
+
+.info-row {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 14px 0;
+  border-bottom: 1px solid #f1f2f6;
+  color: #7c3aed;
+}
+
+.info-row:last-child {
+  border-bottom: none;
+}
+
+.info-row span {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.info-row p {
+  margin-top: 2px;
+  font-size: 14px;
+  color: #1f2937;
+  word-break: break-word;
+}
+
+.logout-btn {
+  width: 100%;
+  margin-top: 18px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 1.5px solid #fecaca;
+  border-radius: 14px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #dc2626;
+  background: #fff;
+}
+
+.logout-btn:disabled {
+  opacity: 0.6;
+}
+
+/* ---------- Coming soon ---------- */
+.coming-soon {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: #1f1b3a;
+}
+
+.coming-soon h3 {
+  margin-top: 14px;
+}
+
+.coming-soon p {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #6b7280;
+}

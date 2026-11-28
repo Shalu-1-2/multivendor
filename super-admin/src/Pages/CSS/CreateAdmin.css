@@ -1,0 +1,150 @@
+
+.create-admin-page {
+  width: 100%;
+  
+}
+
+.page-heading {
+  margin-bottom: 25px;
+}
+
+.page-heading h2 {
+  font-size: 25px;
+  font-weight: 700;
+  color: #18243b;
+  margin: auto;
+  margin: 0 0 7px;
+}
+
+.page-heading p {
+  color: #7b8495;
+  font-size: 14px;
+  margin: 0;
+}
+
+.admin-form-card {
+  background: #fff;
+  border: 1px solid #e9edf3;
+  border-radius: 12px;
+  padding: 25px;
+  max-width: 950px;
+  margin: auto;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.03);
+}
+
+.form-card-heading {
+  border-bottom: 1px solid #edf0f4;
+  padding-bottom: 18px;
+  margin-bottom: 23px;
+}
+
+.form-card-heading h3 {
+  font-size: 18px;
+  color: #202c43;
+  margin: 0 0 6px;
+}
+
+.form-card-heading p {
+  font-size: 13px;
+  color: #8992a2;
+  margin: 0;
+}
+
+.admin-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #354158;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 13px;
+  border: 1px solid #dfe4ec;
+  border-radius: 7px;
+  outline: none;
+  font-size: 13px;
+  font-family: inherit;
+  box-sizing: border-box;
+  background: #fff;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.08);
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #edf0f4;
+}
+
+.reset-btn,
+.create-btn {
+  padding: 11px 22px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.reset-btn {
+  border: 1px solid #dfe4ec;
+  background: white;
+  color: #475569;
+}
+
+.create-btn {
+  border: none;
+  background: #4f46e5;
+  color: white;
+}
+
+.create-btn:hover {
+  background: #3930c4;
+}
+
+@media (max-width: 600px) {
+  .admin-form-card {
+    padding: 17px;
+  }
+
+  .admin-form-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .page-heading h2 {
+    font-size: 21px;
+  }
+
+  .form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .reset-btn,
+  .create-btn {
+    width: 100%;
+  }
+}

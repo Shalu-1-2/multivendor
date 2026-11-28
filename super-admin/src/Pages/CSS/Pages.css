@@ -1,0 +1,272 @@
+/* Super Admin pages: alerts, stats, tables, badges */
+
+.form-group-full {
+  grid-column: 1 / -1;
+}
+
+.form-group input.input-error {
+  border-color: #dc2626;
+}
+
+.field-error {
+  color: #dc2626;
+  font-size: 12px;
+}
+
+.create-btn:disabled,
+.reset-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Alerts */
+.alert {
+  padding: 12px 15px;
+  border-radius: 8px;
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.alert-error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+}
+
+.alert-success {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: #15803d;
+}
+
+.alert a {
+  color: inherit;
+  font-weight: 700;
+  margin-left: 6px;
+}
+
+.muted-text,
+.empty-text {
+  color: #7b8495;
+  font-size: 14px;
+  padding: 20px 5px;
+}
+
+/* Dashboard stat cards */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.stat-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #fff;
+  border: 1px solid #e9edf3;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.03);
+}
+
+.stat-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.tone-purple { background: #eeecff; color: #5845ed; }
+.tone-green  { background: #e7f8ee; color: #16a34a; }
+.tone-red    { background: #feecec; color: #dc2626; }
+.tone-blue   { background: #e6f1ff; color: #2563eb; }
+.tone-orange { background: #fff1e3; color: #ea7a0c; }
+.tone-teal   { background: #e2f7f6; color: #0d9488; }
+
+.stat-label {
+  font-size: 13px;
+  color: #7b8495;
+  margin-bottom: 4px;
+}
+
+.stat-value {
+  font-size: 26px;
+  color: #18243b;
+}
+
+/* Tables */
+.table-card {
+  background: #fff;
+  border: 1px solid #e9edf3;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.03);
+}
+
+.table-card-head h3 {
+  font-size: 17px;
+  color: #202c43;
+  margin-bottom: 12px;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  min-width: 640px;
+}
+
+.data-table th {
+  text-align: left;
+  color: #7b8495;
+  font-weight: 600;
+  padding: 11px 12px;
+  border-bottom: 1px solid #edf0f4;
+  white-space: nowrap;
+}
+
+.data-table td {
+  padding: 13px 12px;
+  border-bottom: 1px solid #f2f4f8;
+  color: #354158;
+  vertical-align: middle;
+}
+
+.sub-text {
+  font-size: 12px;
+  color: #8992a2;
+  margin-top: 3px;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-badge.active  { background: #e7f8ee; color: #15803d; }
+.status-badge.blocked { background: #feecec; color: #b91c1c; }
+
+.btn-block,
+.btn-unblock {
+  padding: 7px 14px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  background: #fff;
+}
+
+.btn-block   { border: 1px solid #fca5a5; color: #dc2626; }
+.btn-unblock { border: 1px solid #86efac; color: #16a34a; }
+
+.btn-block:disabled,
+.btn-unblock:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Toolbar */
+.toolbar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.toolbar-input,
+.toolbar-select {
+  padding: 11px 13px;
+  border: 1px solid #dfe4ec;
+  border-radius: 7px;
+  font-size: 13px;
+  outline: none;
+  background: #fff;
+  font-family: inherit;
+}
+
+.toolbar-input {
+  flex: 1;
+  min-width: 0;
+}
+
+.toolbar-input:focus,
+.toolbar-select:focus {
+  border-color: #4f46e5;
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+  font-size: 13px;
+  color: #7b8495;
+}
+
+.pagination-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.pagination-buttons button {
+  padding: 8px 14px;
+  border: 1px solid #dfe4ec;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.pagination-buttons button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 900px) {
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .stats-grid { grid-template-columns: 1fr; }
+  .toolbar { flex-direction: column; }
+  .pagination { flex-direction: column; align-items: flex-start; }
+}
+
+/* Manage Admins: Block + Reset Password buttons */
+.action-cell {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.btn-reset {
+  padding: 7px 14px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  background: #fff;
+  border: 1px solid #c7d2fe;
+  color: #4f46e5;
+  white-space: nowrap;
+}
+
+.btn-reset:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
